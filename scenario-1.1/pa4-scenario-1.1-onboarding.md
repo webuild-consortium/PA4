@@ -23,6 +23,33 @@
 | Last updated | 2026-11-25 |
 | Overall status | 🟡 |
 
+## Table of contents
+
+- [1.0 Scenario overview](#10-scenario-overview)
+  - [1.1 Business process](#11-business-process)
+  - [1.2 Responsibility split: PA4 and PA2](#12-responsibility-split-pa4-and-pa2)
+  - [1.3 Payment flows](#13-payment-flows)
+  - [1.4 Milestones](#14-milestones)
+  - [1.5 Scope and priorities](#15-scope-and-priorities)
+- [Stage 1: Role identification](#stage-1-role-identification)
+- [Stage 2: Wallet initialization and deployment](#stage-2-wallet-initialization-and-deployment)
+- [Stage 3: ITB onboarding](#stage-3-itb-onboarding)
+- [Stage 4: ITB Basic Conformance (CS-Basic)](#stage-4-itb-basic-conformance-cs-basic)
+- [Stage 5: WEBUILD Trust List Registration](#stage-5-webuild-trust-list-registration)
+- [Stage 6: Trust conformance (CS-Trust)](#stage-6-trust-conformance-cs-trust)
+- [Stage 7: Sectorial-specific conformance](#stage-7-sectorial-specific-conformance)
+- [Stage 8: Role-specific prerequisite provisioning](#stage-8-role-specific-prerequisite-provisioning)
+  - [8.1 Credentials for Scenario 1.1](#81-credentials-for-scenario-11)
+  - [8.2 Provisioning tasks per role](#82-provisioning-tasks-per-role)
+- [Readiness gate (before Stage 9)](#readiness-gate-before-stage-9)
+- [Stage 9: MVP interoperability execution and sign-off](#stage-9-mvp-interoperability-execution-and-sign-off)
+  - [Approved scenario test steps](#approved-scenario-test-steps)
+  - [Actual execution runs](#actual-execution-runs-append-every-run-and-retest)
+  - [Acceptance and sign-off](#acceptance-and-sign-off)
+- [Open questions](#open-questions)
+- [Issues and blockers](#issues-and-blockers)
+- [References](#references)
+
 ---
 
 ## 1.0 Scenario overview
