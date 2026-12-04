@@ -2,8 +2,6 @@
 
 Which companies demo against each other in the MVP. One Seller is always matched with one Buyer: the Seller issues the eInvoice and eReceipt, the Buyer receives them. Each company uses its own Business Wallet (EBW), which can have one or several tech providers.
 
-![PA4 Scenario 2 – MVP constellations](PA4_Scenario2_Constellation.png)
-
 ### Participants
 
 | Company          | Intermediary | Business Wallet – tech provider(s) | Status |
